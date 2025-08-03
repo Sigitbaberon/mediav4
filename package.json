@@ -1,0 +1,16 @@
+
+{
+  "name": "raxnet-media-pages",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler pages dev ./ --kv:RAXNET_KV=\"your_kv_preview_id\" --binding=JWT_SECRET=\"your_dev_secret\""
+  },
+  "dependencies": {
+    "hono": "^4.0.9"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240222.0",
+    "wrangler": "^3.30.1"
+  }
+}
